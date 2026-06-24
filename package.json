@@ -68,7 +68,7 @@
     "yargs": "^11.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.0.0-beta.46",
+    "@babel/core": "^7.29.6",
     "@develar/gitbook": "3.2.11",
     "@types/debug": "^0.0.30",
     "@types/ejs": "^2.5.1",
